@@ -1,0 +1,38 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.umain {
+  overflow: hidden;
+  background: #f6f7fb;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+}
+// 540px
+@include xsm-sm {
+  .auto__container {
+    padding: 0 16px;
+  }
+}

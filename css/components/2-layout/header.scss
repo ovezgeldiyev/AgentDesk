@@ -1,0 +1,79 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.uhead {
+  margin-bottom: 10px;
+  padding-top: 60px;
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 209px;
+      img {
+        width: 100%;
+      }
+    }
+    &-side {
+      display: flex;
+      align-items: center;
+    }
+    p {
+      font-weight: 600;
+      font-size: 15px;
+      line-height: 22px;
+      color: $black;
+    }
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .uhead {
+    padding-top: 40px;
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .uhead {
+    margin-bottom: 20px;
+    padding-top: 30px;
+    &__inner {
+      &-logo {
+        width: 180px;
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .uhead {
+    &__inner {
+      &-logo {
+        width: 150px;
+      }
+      &-side {
+        p {
+          display: none;
+        }
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .uhead {
+    padding-top: 22px;
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}
